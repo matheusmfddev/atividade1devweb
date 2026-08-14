@@ -5,33 +5,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Sobre Mim</title>
+    <title>Matheus Durães - Desenvolvimento Web</title>
 
-    <!-- Devicon - Ícones das tecnologias -->
+
     <link
         rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
     >
 
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            line-height: 1.6;
-            padding: 30px;
-            background-color: #f5f5f5;
-            color: #488192;
-        }
-
-        h1,
-        h2 {
+            background-color: #f4f4f4;
             color: #333;
+            line-height: 1.6;
         }
 
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #222;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+    
         .tech-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
             gap: 20px;
-            margin-top: 20px;
         }
 
         .tech {
@@ -42,16 +76,15 @@
 
             padding: 20px;
 
-            background-color: white;
+            background-color: #f8f8f8;
             border-radius: 10px;
 
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-
-            transition: transform 0.2s;
+            transition: 0.3s;
         }
 
         .tech:hover {
             transform: translateY(-5px);
+            background-color: #eeeeee;
         }
 
         .tech i {
@@ -63,144 +96,227 @@
             font-weight: bold;
         }
 
-        a {
-            color: #0077cc;
-            text-decoration: none;
-            font-weight: bold;
+   
+        .portfolio {
+            text-align: center;
         }
 
-        a:hover {
-            text-decoration: underline;
+        .portfolio a {
+            display: inline-block;
+            padding: 12px 25px;
+
+            background-color: #222;
+            color: white;
+
+            text-decoration: none;
+            border-radius: 8px;
+
+            transition: 0.3s;
+        }
+
+        .portfolio a:hover {
+            background-color: #444;
+        }
+
+        .ficha {
+            list-style: none;
+        }
+
+        .ficha li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
         }
     </style>
 </head>
 
 <body>
 
-    <h1>Sobre Mim</h1>
+    <header>
+        <h1>Matheus Durães</h1>
 
-    <p>
-        Meu nome é Matheus Durães, tenho 22 anos e sou de Belo Horizonte - MG.
-    </p>
+        <p>
+            ARA0062 · Desenvolvimento Web em HTML5, CSS, JavaScript e PHP
+        </p>
+    </header>
 
-    <p>
-        Sou formado em Assistente de Programação e Desenvolvimento Web pelo
-        SENAI CTTI e atualmente curso Análise e Desenvolvimento de Sistemas
-        na Newton Paiva | Wyden.
-    </p>
+    <main>
 
-    <p>
-        Tenho paixão por tecnologia e desenvolvimento de software, com foco
-        em Front-End. Estou sempre estudando novas tecnologias, criando
-        projetos práticos e buscando aprimorar minhas habilidades para
-        desenvolver aplicações modernas, responsivas e de qualidade.
-    </p>
+       
+        <section>
+            <h2>Sobre Mim</h2>
 
-    <h2>Formação Acadêmica</h2>
+            <p>
+                Meu nome é Matheus Durães, tenho 22 anos e sou de Belo Horizonte - MG.
+                Sou formado em Assistente de Programação e Desenvolvimento Web pelo
+                SENAI CTTI e atualmente curso Análise e Desenvolvimento de Sistemas
+                na Newton Paiva | Wyden.
+            </p>
 
-    <p>
-      Analise e Desenvolvimento de Sistemas- Graduação- Newton Paiva-Wyden. 
-      Iniciado em Março de 2026 -Conclusão prevista para Junho de 2028.
-      Cursando 2 Periodo
-    </p>
+            <p>
+                Tenho paixão por tecnologia e desenvolvimento de software, com foco
+                em Front-End. Estou sempre estudando novas tecnologias, criando
+                projetos práticos e buscando aprimorar minhas habilidades para
+                desenvolver aplicações modernas, responsivas e de qualidade.
+            </p>
+        </section>
 
-     <p>
-      Aprendizagem Industrial-Assistente de Programação Web-SENAI CTTI 
-      Iniciado em Janeiro de 2025 -Concluido em Dezembro de 2025.
-    </p>
+       
+        <section>
+            <h2>Formação Acadêmica</h2>
 
-    <p>
-        <a
-            href="https://matheusmfd7.github.io/portifoliomfd"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            Meu Portfólio
-        </a>
-    </p>
+            <p>
+                Sou formado em Assistente de Programação e Desenvolvimento Web
+                pelo SENAI CTTI e atualmente estou graduando em Análise e
+                Desenvolvimento de Sistemas pela Newton Paiva | Wyden.
+            </p>
+        </section>
 
-    <section>
-        <h2>Linguagens e Tecnologias</h2>
+    
+        <section>
 
-        <div class="tech-grid">
+            <h2>Linguagens e Tecnologias</h2>
 
-            <div class="tech">
-                <i class="devicon-html5-plain colored"></i>
-                <span>HTML</span>
+            <div class="tech-grid">
+
+                <div class="tech">
+                    <i class="devicon-html5-plain colored"></i>
+                    <span>HTML</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-css3-plain colored"></i>
+                    <span>CSS</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-javascript-plain colored"></i>
+                    <span>JavaScript</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-react-original colored"></i>
+                    <span>React</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-bootstrap-plain colored"></i>
+                    <span>Bootstrap</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-nodejs-plain colored"></i>
+                    <span>Node.js</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-php-plain colored"></i>
+                    <span>PHP</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-python-plain colored"></i>
+                    <span>Python</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-mysql-plain colored"></i>
+                    <span>MySQL</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-git-plain colored"></i>
+                    <span>Git</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-github-original"></i>
+                    <span>GitHub</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-vitejs-plain colored"></i>
+                    <span>Vite</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-npm-original-wordmark colored"></i>
+                    <span>npm</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-json-plain colored"></i>
+                    <span>JSON</span>
+                </div>
+
+                <div class="tech">
+                    <i class="devicon-bash-plain colored"></i>
+                    <span>REST API</span>
+                </div>
+
             </div>
 
-            <div class="tech">
-                <i class="devicon-css3-plain colored"></i>
-                <span>CSS</span>
-            </div>
+        </section>
 
-            <div class="tech">
-                <i class="devicon-javascript-plain colored"></i>
-                <span>JavaScript</span>
-            </div>
+       
+        <section>
+            <h2>Tag que achei mais útil</h2>
 
-            <div class="tech">
-                <i class="devicon-react-original colored"></i>
-                <span>React</span>
-            </div>
+            <p>
+                A tag que mais achei útil na aula 02 foi a
+                <strong>&lt;p&gt;</strong>, porque ela é utilizada para criar
+                parágrafos e organizar melhor os textos dentro de uma página HTML.
+            </p>
 
-            <div class="tech">
-                <i class="devicon-bootstrap-plain colored"></i>
-                <span>Bootstrap</span>
-            </div>
+            <p>
+                Também aprendi que o navegador ignora espaços extras e quebras
+                de linha que colocamos diretamente no código HTML.
+            </p>
+        </section>
 
-            <div class="tech">
-                <i class="devicon-nodejs-plain colored"></i>
-                <span>Node.js</span>
-            </div>
+       
+        <section class="portfolio">
 
-            <div class="tech">
-                <i class="devicon-php-plain colored"></i>
-                <span>PHP</span>
-            </div>
+            <h2>Meu Portfólio</h2>
 
-            <div class="tech">
-                <i class="devicon-python-plain colored"></i>
-                <span>Python</span>
-            </div>
+            <p>
+                Confira meus projetos e trabalhos desenvolvidos:
+            </p>
 
-            <div class="tech">
-                <i class="devicon-mysql-plain colored"></i>
-                <span>MySQL</span>
-            </div>
+            <a
+                href="https://matheusmfd7.github.io/portifoliomfd"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Acessar meu Portfólio
+            </a>
 
-            <div class="tech">
-                <i class="devicon-git-plain colored"></i>
-                <span>Git</span>
-            </div>
+        </section>
 
-            <div class="tech">
-                <i class="devicon-github-original"></i>
-                <span>GitHub</span>
-            </div>
+        
+        <section>
+            <h2>Ficha do Aluno</h2>
 
-            <div class="tech">
-                <i class="devicon-vitejs-plain colored"></i>
-                <span>Vite</span>
-            </div>
+            <ul class="ficha">
+                <li><strong>Nome:</strong> Matheus Durães</li>
+                <li><strong>Matrícula:</strong> 202601396404</li>
+                <li><strong>Papel:</strong> Aluno</li>
+                <li><strong>Modalidade:</strong> Entrega individual</li>
+            </ul>
+        </section>
 
-            <div class="tech">
-                <i class="devicon-npm-original-wordmark colored"></i>
-                <span>npm</span>
-            </div>
+    </main>
 
-            <div class="tech">
-                <i class="devicon-json-plain colored"></i>
-                <span>JSON</span>
-            </div>
-
-            <div class="tech">
-                <i class="devicon-bash-plain colored"></i>
-                <span>REST API</span>
-            </div>
-
-        </div>
-    </section>
+    <footer>
+        <p>Desenvolvimento Web - HTML5, CSS, JavaScript e PHP</p>
+        <p>Matheus Durães</p>
+    </footer>
 
 </body>
 
